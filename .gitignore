@@ -1,0 +1,36 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Database credentials
+.env
+.env.*
+!.env.example
+config/local.yaml
+config/local.json
+
+# MongoDB data
+mongodb-data/
+data/db/
+dump/
+*.bson
+*.wt
+
+# Experiment data
+data/generated/
+results/raw/
+logs/
+*.log
+tmp/
+
+# Others
+.ipynb_checkpoints/
+Thumbs.db
