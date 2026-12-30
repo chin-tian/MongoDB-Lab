@@ -1,7 +1,42 @@
-# IDE
-.idea/
-.vscode/
-*.iml
+# Ignore all root entries by default
+/*
+
+# Project files
+!/.gitignore
+!/README.md
+!/main.py
+!/requirements.txt
+!/LICENSE
+!/LICENSE.md
+
+# Public configuration templates
+!/config/
+/config/*
+!/config/standalone.example.json
+
+# Experiment scripts
+!/scripts/
+/scripts/*
+!/scripts/generate_orders.py
+!/scripts/mongo_check.py
+!/scripts/resource_check.py
+!/scripts/standalone_lab.py
+!/scripts/performance_lab.py
+!/scripts/verify_performance.py
+
+# Local documents and experiment materials
+/Job-Reference/
+/docs/
+/results/
+/tests/
+/tmp/
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
 
 # Python
 __pycache__/
@@ -10,27 +45,17 @@ __pycache__/
 .venv/
 venv/
 
-# Database credentials
-.env
-.env.*
-!.env.example
-config/local.yaml
-config/local.json
+# IDE
+.idea/
+.vscode/
+
+# Temporary files and logs
+~$*
+*.log
+*.etl
+*.etl.*
 
 # MongoDB data
-mongodb-data/
-data/db/
-dump/
-*.bson
 *.wt
+*.bson
 
-# Experiment data
-data/generated/
-results/raw/
-logs/
-*.log
-tmp/
-
-# Others
-.ipynb_checkpoints/
-Thumbs.db
